@@ -1,0 +1,32 @@
+proxies:
+- alpn:
+  - h2
+  - http/1.1
+  name: '-1|1|9,13|俄罗斯 | #4 | uu6.top'
+  network: ws
+  port: 443
+  server: 82.148.239.211
+  servername: de10-ru.node.aleque-cdn.net
+  tls: false
+  type: vless
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      Host: de10-ru.node.aleque-cdn.net
+    path: '%2Fentry%2Faleque%2Fde10fp=firefoxsecurity=tls'
+- alpn:
+  - h2
+  - http/1.1
+  name: -1|1|10,14|俄罗斯 (4) | uu6.top
+  network: ws
+  port: 443
+  server: 82.148.239.211
+  servername: de10-ru.node.aleque-cdn.net
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: bbc9327b-666a-42c2-b6df-0e41f4ca2322
+  ws-opts:
+    headers:
+      Host: de10-ru.node.aleque-cdn.net
+    path: /entry/aleque/de10fp=firefoxsecurity=tls

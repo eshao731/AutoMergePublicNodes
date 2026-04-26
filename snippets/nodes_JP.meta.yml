@@ -1,0 +1,15 @@
+proxies:
+- alpn:
+  - http/1.1
+  name: -1|1|28|🇯🇵 日本 | JPN | uu6.top
+  network: ws
+  port: 443
+  server: 35.78.169.69
+  servername: magic-c1j.pages.dev
+  tls: false
+  type: vless
+  uuid: 0e32ff3b-6d67-45da-8846-2331f05b2bb8
+  ws-opts:
+    headers:
+      Host: magic-c1j.pages.dev
+    path: '%2Fsecurity=tls'

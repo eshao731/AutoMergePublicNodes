@@ -1,0 +1,81 @@
+proxies:
+- name: -1|1|9,13|德国 | uu6.top
+  network: ws
+  port: 8443
+  server: 178.104.227.104
+  servername: m230c.y04g.fkj.s9.edui.bbroot.com
+  tls: false
+  type: vless
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: m230c.y04g.fkj.s9.edui.bbroot.com
+    path: '%2Fpg%2Fli8571-f86256e9bb5299f2security=tls'
+- name: '-1|1|9,13|德国 | #3 | uu6.top'
+  network: ws
+  port: 8443
+  server: 178.104.176.97
+  servername: m230c.y04g.fkj.s9.edui.bbroot.com
+  tls: false
+  type: vless
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: m230c.y04g.fkj.s9.edui.bbroot.com
+    path: '%2Fpg%2Fli8571-f86256e9bb5299f2security=tls'
+- name: -1|1|10,14|德国 (2) | uu6.top
+  network: ws
+  port: 8443
+  server: 178.104.227.104
+  servername: m230c.y04g.fkj.s9.edui.bbroot.com
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: m230c.y04g.fkj.s9.edui.bbroot.com
+    path: /pg/li8571-f86256e9bb5299f2security=tls
+- name: -1|1|10,14|德国 (4) | uu6.top
+  network: ws
+  port: 8443
+  server: 178.104.176.97
+  servername: m230c.y04g.fkj.s9.edui.bbroot.com
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: m230c.y04g.fkj.s9.edui.bbroot.com
+    path: /pg/li8571-f86256e9bb5299f2security=tls
+- alpn:
+  - http/1.1
+  name: '-1|1|26|🇩🇪 德国 | #1 | uu6.top'
+  network: ws
+  port: 8111
+  server: 94.103.90.148
+  servername: cascade-va304.axolab.org
+  skip-cert-verify: true
+  tls: false
+  type: vless
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  ws-opts:
+    headers:
+      Host: cascade-va304.axolab.org
+    path: /pilot-wsfp=firefoxsecurity=tls
+- alpn:
+  - http/1.1
+  name: '-1|1|27|德国 | #13 | uu6.top'
+  network: ws
+  port: 8111
+  server: 94.103.90.148
+  servername: cascade-va304.axolab.org
+  skip-cert-verify: true
+  tls: true
+  type: vless
+  uuid: 368f7f2a-6d52-44ad-88a4-da5a8f6c29f7
+  ws-opts:
+    headers:
+      Host: cascade-va304.axolab.org
+    path: '%2Fpilot-wsflow=-udp443fp=firefox'

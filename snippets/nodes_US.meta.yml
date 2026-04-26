@@ -1,0 +1,353 @@
+proxies:
+- name: '-1|1|7,13|美国 | #2 | uu6.top'
+  network: ws
+  port: 2083
+  server: 172.67.74.177
+  servername: edge.yzkvm.top
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  ws-opts:
+    headers:
+      Host: edge.yzkvm.top
+    path: '%2Fsecurity=tls'
+- alpn:
+  - http/1.1
+  name: -1|1|7,24|美国+CloudFlare | uu6.top
+  network: ws
+  port: 443
+  server: 104.26.0.1
+  servername: ezaccess-project-f62c30.pages.dev
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: e56059f1-5a1a-4d0a-a2d0-58ecb4eb2f3f
+  ws-opts:
+    headers:
+      Host: ezaccess-project-f62c30.pages.dev
+    path: '%2FeyJqdW5rIjoiZWlPODVjTnhnaSIsInByb3RvY29sIjoidmwiLCJtb2RlIjoicHJveHlpcCIsInBhbmVsSVBzIjpbXX0%3Dsecurity=tls'
+- name: -1|1|8,14|美国 (2) | uu6.top
+  network: ws
+  port: 2083
+  server: 172.67.74.177
+  servername: edge.yzkvm.top
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: bba95b1f-f48c-454b-897b-a6c6bc307df1
+  ws-opts:
+    headers:
+      Host: edge.yzkvm.top
+    path: /security=tls
+- name: '-1|1|9,13|美国 | #16 | uu6.top'
+  network: ws
+  port: 443
+  server: 103.11.76.162
+  servername: 80wpx.8who.e02.0l.edui.bbroot.com
+  tls: false
+  type: vless
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: 80wpx.8who.e02.0l.edui.bbroot.com
+    path: '%2Fpg%2Fli8571-f86256e9bb5299f2security=tls'
+- name: '-1|1|9|US美国 | #46 | uu6.top'
+  network: ws
+  port: 2083
+  server: 172.66.44.211
+  servername: wk1.f1w.de5.net
+  tls: false
+  type: vless
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  ws-opts:
+    headers:
+      Host: wk1.f1w.de5.net
+    path: '%2Fsecurity=tls'
+- name: '-1|1|9|US美国 | #61 | uu6.top'
+  network: ws
+  port: 443
+  server: help1.digikala-aparat-zula.com
+  servername: wallweb8.pages.dev
+  tls: false
+  type: vless
+  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  ws-opts:
+    headers:
+      Host: wallweb8.pages.dev
+    path: '%2Fsecurity=tls'
+- name: '-1|1|9|US美国 | #64 | uu6.top'
+  network: ws
+  port: 443
+  server: 104.26.14.111
+  servername: v2n5.11676767.xyz
+  tls: false
+  type: vless
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v2n5.11676767.xyz
+    path: '%2Fdoujin%2Fchannels%2Fcbsecurity=tls'
+- name: -1|1|10,14|美国 (50) | uu6.top
+  network: ws
+  port: 443
+  server: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  servername: relieved-alexia-voice-google-7eb68f94.koyeb.app
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 640943ce-18c9-4136-bc26-edd525292e1a
+  ws-opts:
+    path: /vlesssecurity=tls
+- name: -1|1|10,14|美国 (16) | uu6.top
+  network: ws
+  port: 443
+  server: 103.11.76.162
+  servername: 80wpx.8who.e02.0l.edui.bbroot.com
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: f3dbaf82-6151-ea0c-5fca-9baaff1ffbcb
+  ws-opts:
+    headers:
+      Host: 80wpx.8who.e02.0l.edui.bbroot.com
+    path: /pg/li8571-f86256e9bb5299f2security=tls
+- name: -1|1|10|US美国 (33) | uu6.top
+  network: ws
+  port: 2083
+  server: 172.66.44.211
+  servername: wk1.f1w.de5.net
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: d342d11e-d424-4583-b36e-524ab1f0afa4
+  ws-opts:
+    headers:
+      Host: wk1.f1w.de5.net
+    path: /security=tls
+- name: -1|1|10|US美国 (37) | uu6.top
+  network: ws
+  port: 443
+  server: help1.digikala-aparat-zula.com
+  servername: wallweb8.pages.dev
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 20e565e1-3858-40bf-94e8-4ec9624fc985
+  ws-opts:
+    headers:
+      Host: wallweb8.pages.dev
+    path: /security=tls
+- name: -1|1|10|US美国 (38) | uu6.top
+  network: ws
+  port: 443
+  server: 104.26.14.111
+  servername: v2n5.11676767.xyz
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v2n5.11676767.xyz
+    path: /doujin/channels/cbsecurity=tls
+- alpn:
+  - http/1.1
+  name: -1|1|10,14|美国 (46) | uu6.top
+  network: ws
+  port: 443
+  server: 65.9.95.124
+  servername: d23br0fn2cyr09.cloudfront.net
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 8b2768b4-6568-4bb5-a8eb-4f854e811447
+  ws-opts:
+    headers:
+      Host: d23br0fn2cyr09.cloudfront.net
+    path: /security=tls
+- name: -1|1|13|美国 | uu6.top
+  network: ws
+  port: 443
+  server: 172.66.0.118
+  servername: v1n3.11676767.xyz
+  tls: false
+  type: vless
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+    path: '%2Fpicture%2Flessonssecurity=tls'
+- alpn:
+  - http/1.1
+  name: '-1|1|13|美国 | #9 | uu6.top'
+  network: ws
+  port: 443
+  server: 104.21.33.59
+  servername: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+  tls: false
+  type: vless
+  uuid: 433740ea-3d53-43bf-8887-a90af78ae753
+  ws-opts:
+    headers:
+      Host: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+    path: '%2Fvl%2FKSPdmco70dfoXFS292o2Nv6yPt%3Fed%3D2560fp=unsafesecurity=tls'
+- name: '-1|1|14|美国 | #67 | uu6.top'
+  network: ws
+  port: 443
+  server: 172.66.0.118
+  servername: v1n3.11676767.xyz
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 5d7b401c-78fa-4254-872e-6d42bf7e75ec
+  ws-opts:
+    headers:
+      Host: v1n3.11676767.xyz
+    path: /picture/lessonssecurity=tls
+- name: '-1|1|13|美国 | #6 | uu6.top'
+  network: ws
+  port: 443
+  server: 10080-64e.pages.dev
+  servername: 10080-64e.pages.dev
+  tls: false
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: 10080-64e.pages.dev
+    path: '%2Fsecurity=tls'
+- alpn:
+  - http/1.1
+  name: -1|1|14|美国 (9) | uu6.top
+  network: ws
+  port: 443
+  server: 104.21.33.59
+  servername: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 433740ea-3d53-43bf-8887-a90af78ae753
+  ws-opts:
+    headers:
+      Host: pv3x6al7mq4uucu7c-w1ou505zc55wmf.pages.dev
+    path: /vl/KSPdmco70dfoXFS292o2Nv6yPt?ed=2560fp=unsafesecurity=tls
+- name: -1|1|14|美国 (5) | uu6.top
+  network: ws
+  port: 443
+  server: 10080-64e.pages.dev
+  servername: 10080-64e.pages.dev
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: 10080-64e.pages.dev
+    path: /security=tls
+- name: -1|1|24|美国+CloudFlare节点 | uu6.top
+  network: ws
+  port: 2087
+  server: 104.16.205.122
+  servername: sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev
+  tls: false
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: sfsmzggh4hyy2i-0oy5s5dtmkjv2nam6.pages.dev
+    path: '%2Fsecurity=tls'
+- name: '-1|1|24|美国+CloudFlare节点 | uu6.top #1'
+  network: ws
+  port: 2096
+  server: 172.64.153.109
+  servername: mohammad38526.pages.dev
+  tls: false
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: mohammad38526.pages.dev
+    path: '%2Fsecurity=tls'
+- name: '-1|1|24|美国+CloudFlare节点 | uu6.top #2'
+  network: ws
+  port: 2053
+  server: 104.17.145.145
+  servername: pilot4f8f.pages.dev
+  tls: false
+  type: vless
+  uuid: 51a0af77-a60c-4d9b-81a4-f50e1b38d90b
+  ws-opts:
+    headers:
+      Host: pilot4f8f.pages.dev
+    path: '%2Fsecurity=tls'
+- name: -1|1|24|美国+加利福尼亚州洛杉矶Qua | uu6.top
+  network: ws
+  port: 443
+  server: 66.154.108.187
+  servername: v5-4b5.pages.dev
+  tls: false
+  type: vless
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  ws-opts:
+    headers:
+      Host: v5-4b5.pages.dev
+    path: '%2Fsecurity=tls'
+- name: '-1|1|13|美国 | #11 | uu6.top'
+  network: ws
+  port: 443
+  server: 216.24.57.15
+  servername: four04-rd37.onrender.com
+  tls: false
+  type: vless
+  uuid: 2ee0d2aa-867e-a77e-9538-2edfc0b242aa
+  ws-opts:
+    headers:
+      Host: four04-rd37.onrender.com
+    path: '%2Fws%2F2ee0d2aa-867e-a77e-9538-2edfc0b242aafp%3Dfirefoxfp%3Dchromesecurity=tls'
+- name: -1|1|14|美国 (11) | uu6.top
+  network: ws
+  port: 443
+  server: 216.24.57.15
+  servername: four04-rd37.onrender.com
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 2ee0d2aa-867e-a77e-9538-2edfc0b242aa
+  ws-opts:
+    headers:
+      Host: four04-rd37.onrender.com
+    path: /ws/2ee0d2aa-867e-a77e-9538-2edfc0b242aafp=firefoxfp=chromesecurity=tls
+- alpn:
+  - http/1.1
+  name: '-1|1|28|🇺🇸 美国 | USA | # | uu6.top'
+  network: ws
+  port: 443
+  server: 104.17.139.129
+  servername: magic-c1j.pages.dev
+  tls: false
+  type: vless
+  uuid: 0e32ff3b-6d67-45da-8846-2331f05b2bb8
+  ws-opts:
+    headers:
+      Host: magic-c1j.pages.dev
+    path: '%2Fsecurity=tls'
+- name: '-1|1|28|🇺🇸 美国 | USA | # | uu6.top #1'
+  network: ws
+  port: 443
+  server: 172.66.0.1
+  servername: jlq1991.pages.dev
+  tls: false
+  type: vless
+  uuid: fa2031da-273e-40da-8a06-54ab1f2b182e
+  ws-opts:
+    headers:
+      Host: jlq1991.pages.dev
+    path: '%2F%3Fed%3D2048security=tls'
+- name: -1|1|1|1|1|1|1|1|1|1|🇺🇸 | uu6.top
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  port: 22301
+  server: 38.106.19.247
+  skip-cert-verify: true
+  sni: qwec35.sadmartini.com
+  type: trojan
