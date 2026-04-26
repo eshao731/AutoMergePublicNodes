@@ -1,0 +1,46 @@
+proxies:
+- grpc-opts:
+    grpc-service-name: 99f2107b03f8security=tls
+  name: -1|1|1|1|10|US美国 (12) | uu6.top
+  network: grpc
+  port: 443
+  server: 162.35.101.177
+  servername: 0592efg.us8.h1clayd.click
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- name: -1|1|1|1|10|US美国 (18) | uu6.top
+  network: ws
+  port: 443
+  server: xray-ikmqcro3-rapid-river-6.cloady.io
+  servername: xray-ikmqcro3-rapid-river-6.cloady.io
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: 213224a4-6cd1-b7f4-8bbc-4f50e5ed847b
+  ws-opts:
+    path: /c54a815e676d9accsecurity=tls
+- alterId: 0
+  cipher: auto
+  name: -1|1|1|1|26|🇺🇸 美国 | USA | uu6.top
+  network: http
+  port: 52080
+  server: 23.94.83.37
+  tls: false
+  type: vmess
+  uuid: 355c1760-9bde-4b77-916b-5191e7f704a3
+- alpn:
+  - http/1.1
+  name: '-1|1|1|1|26|🇺🇸 美国 | USA | uu6.top #1'
+  network: ws
+  port: 443
+  server: qqqqqqq.33-02.kdns.fr
+  servername: qqqqqqq.33-02.kdns.fr
+  tls: false
+  type: vless
+  uuid: 8b10a8a5-3761-4e56-ada9-f1b989c47fde
+  ws-opts:
+    headers:
+      Host: qqqqqqq.33-02.kdns.fr
+    path: /WszDPCAg5aSGUcUART0iRzqasecurity=tls

@@ -1,0 +1,57 @@
+proxies:
+- client-fingerprint: firefox
+  flow: xtls-rprx-vision
+  name: -1|1|1|1|10|DE德国 (2) | uu6.top
+  port: 443
+  server: 13.141.36.63
+  servername: 4935e4t.de25.h1clayd.click
+  skip-cert-verify: false
+  tls: true
+  type: vless
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+- grpc-opts:
+    grpc-service-name: a8925b14bd1bfp=firefoxsecurity=tls
+  name: -1|1|1|1|10|DE德国 (12) | uu6.top
+  network: grpc
+  port: 443
+  server: a6225ag.nl22.h1clayd.shop
+  servername: a6225ag.nl22.h1clayd.shop
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+- grpc-opts:
+    grpc-service-name: 99f2107b03f8fp=edgesecurity=tls
+  name: -1|1|1|1|10|DE德国 (13) | uu6.top
+  network: grpc
+  port: 443
+  server: 153.56.230.6
+  servername: 0592efg.us8.h1clayd.click
+  skip-cert-verify: false
+  tls: false
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+- grpc-opts:
+    grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/fp=firefoxsecurity=tls
+  name: -1|1|1|1|26|🇩🇪 德国 | DEU | uu6.top
+  network: grpc
+  port: 443
+  server: 179.254.166.8
+  servername: rankbackoff.cleanfoodshop.org
+  tls: false
+  type: vless
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+- alterId: 0
+  cipher: auto
+  name: -1|1|1|1|1|1|26|🇩🇪 德国 | | uu6.top
+  network: ws
+  port: 443
+  server: avgobeat.org
+  servername: avgobeat.org
+  tls: true
+  type: vmess
+  uuid: ee716238-0808-4db5-a6be-145dab475114
+  ws-opts:
+    headers:
+      Host: avgobeat.org
+    path: /linkvws
